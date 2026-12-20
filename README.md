@@ -40,3 +40,6 @@ A lightweight Beat Saber mod that adds custom song filters and sorters to Better
 ## Installation
 1. Download the latest release.
 2. Drag and drop the files into your main Beat Saber directory.
+
+## AI Usage Disclaimer
+*Made with AI assistance; manually reviewed and tested on Beat Saber 1.40.8.*
